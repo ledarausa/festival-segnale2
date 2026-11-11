@@ -1,0 +1,306 @@
+/* Segnale: esempio completo della consegna su Home e Programma. */
+
+/* Valori condivisi: le regole interessate li richiamano con var(). */
+:root {
+  --colore-primario: #234c78;
+  --colore-primario-scuro: #163454;
+  --colore-sfondo: #f5f2e9;
+  --colore-testo: #202923;
+  --font-testo: Arial, Helvetica, sans-serif;
+  --font-titoli: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--colore-sfondo);
+  color: var(--colore-testo);
+  font-family: var(--font-testo);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--colore-primario);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus {
+  outline: 3px solid var(--colore-testo);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 92%;
+  max-width: 68rem;
+  margin: 0 auto;
+}
+
+.site-header {
+  padding: 1.25rem 0;
+  border-bottom: 4px solid var(--colore-primario);
+}
+
+.brand {
+  display: inline-block;
+  color: var(--colore-testo);
+  font-size: 1.75rem;
+  font-weight: bold;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.brand span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: normal;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  display: inline-block;
+  margin-right: 1rem;
+  padding: 0.25rem 0;
+}
+
+.intro {
+  padding: 3rem 0 1rem;
+}
+
+.eyebrow,
+.event-meta {
+  color: #46564b;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-titoli);
+  line-height: 1.2;
+}
+
+h1 {
+  max-width: 18ch;
+  margin: 0.75rem 0 1.25rem;
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 1.375rem;
+}
+
+.lead {
+  max-width: 48ch;
+  font-size: 1.25rem;
+}
+
+.reading-text {
+  max-width: 65ch;
+}
+
+.button-link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--colore-primario);
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button-link:hover {
+  background: var(--colore-primario-scuro);
+}
+
+.content-section {
+  margin: 2rem 0 3rem;
+}
+
+.festival-image {
+  display: block;
+  width: 100%;
+  max-width: 54rem;
+  height: auto;
+  margin-top: 1.5rem;
+  border-radius: 0.75rem;
+}
+
+.venues {
+  padding-left: 1.25rem;
+}
+
+.venues li {
+  margin-bottom: 0.5rem;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.event-card {
+  overflow: hidden;
+  border: 1px solid #b7c0b7;
+  border-radius: 0.75rem;
+  background: #ffffff;
+}
+
+.event-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.event-body {
+  padding: 1.5rem;
+}
+
+.event-place {
+  margin-bottom: 0;
+  color: #46564b;
+  font-size: 0.875rem;
+}
+
+.site-footer {
+  padding: 1.25rem 0;
+  border-top: 1px solid #b7c0b7;
+  color: #46564b;
+  font-size: 0.875rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: -6rem;
+  left: 1rem;
+  padding: 0.75rem 1rem;
+  background: #ffffff;
+  color: var(--colore-testo);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Stili per il carosello Swiper delle sedi */
+.sedi-swiper {
+  width: 100%;
+  max-width: 54rem;
+  margin: 1.5rem 0;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #b7c0b7;
+}
+
+.slide-content {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide-content img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+}
+
+.slide-content figcaption {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.slide-content figcaption h3 {
+  margin-top: 0;
+  color: var(--colore-primario);
+}
+
+.slide-content figcaption p {
+  margin-bottom: 0;
+  color: #46564b;
+}
+
+/* Accessibilità e contrasto per pulsanti Swiper */
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--colore-primario);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1.5rem;
+  border-radius: 50%;
+}
+
+.swiper-button-next:focus,
+.swiper-button-prev:focus {
+  outline: 3px solid var(--colore-testo);
+  background: #ffffff;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* Stili per mappa e indirizzi (Come arrivare) */
+.map-container {
+  margin: 1.5rem 0;
+  max-width: 54rem;
+}
+
+#mappa-sedi {
+  width: 100%;
+  height: 450px;
+  border: 1px solid #b7c0b7;
+  border-radius: 0.75rem;
+  display: block;
+}
+
+.map-link-container {
+  margin-top: 0.5rem;
+}
+
+.addresses-list li {
+  margin-bottom: 1.25rem;
+}
+
+.addresses-list a {
+  display: inline-block;
+  margin-top: 0.25rem;
+}
+
+/* Breakpoints Responsivi */
+@media (min-width: 600px) {
+  .event-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .event-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.addresses-list strong {
+  font-family: var(--font-titoli);
+  font-size: 1.25rem; /* Le ingrandisce leggermente per farle sembrare dei piccoli titoli */
+}
