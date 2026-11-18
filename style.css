@@ -6,8 +6,8 @@
   --colore-primario-scuro: #163454;
   --colore-sfondo: #f5f2e9;
   --colore-testo: #202923;
-  --font-testo: Arial, Helvetica, sans-serif;
-  --font-titoli: Georgia, "Times New Roman", serif;
+  --font-testo: Helvetica, Arial, sans-serif;
+  --font-titoli: Helvetica, Arial, sans-serif;
 }
 
 * {
@@ -43,8 +43,20 @@ a:focus {
 }
 
 .site-header {
-  padding: 1.25rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Evita che lo slider Swiper o la mappa uMap coprano l'intestazione */
+  background-color: var(--colore-sfondo); /* Sfondo opaco per mantenere il testo leggibile durante lo scorrimento */
+  padding: 0.75rem 0; /* Compatto su telefono per lasciare spazio alla lettura */
   border-bottom: 4px solid var(--colore-primario);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); /* Leggera ombra per staccarlo dal contenuto */
+}
+
+/* Su schermi da 600px in su ripristina il padding più ampio */
+@media (min-width: 600px) {
+  .site-header {
+    padding: 1.25rem 0;
+  }
 }
 
 .brand {
@@ -68,9 +80,8 @@ nav {
 }
 
 nav a {
-  display: inline-block;
-  margin-right: 1rem;
-  padding: 0.25rem 0;
+display: block;
+padding: 0.35rem 0;
 }
 
 .intro {
@@ -303,4 +314,15 @@ h3 {
 .addresses-list strong {
   font-family: var(--font-titoli);
   font-size: 1.25rem; /* Le ingrandisce leggermente per farle sembrare dei piccoli titoli */
+}
+/* Da 600 px: menu orizzontale e due colonne per gli eventi. */
+@media (min-width: 600px) {
+nav a {
+display: inline-block;
+margin-right: 1.25rem;
+}
+
+.event-grid {
+grid-template-columns: repeat(2, 1fr);
+}
 }
