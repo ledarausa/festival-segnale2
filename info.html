@@ -21,6 +21,30 @@
   </header>
 
   <main id="contenuto" class="container">
+    <section class="content-section" aria-labelledby="titolo-meteo">
+      <h2 id="titolo-meteo">Meteo a Torino adesso</h2>
+      <div class="meteo-box">
+        <div class="meteo-layout">
+          <div class="meteo-media">
+            <img id="meteo-gif" src="assets/meteo/nuvoloso.gif" alt="GIF di Anna Pettinelli su RDS con la scritta È nuvoloso" width="160" height="160">
+            <button type="button" id="btn-meteo-interattivo" class="meteo-btn">Clicca per mettere in pausa</button>
+          </div>
+
+          <div class="meteo-testi">
+            <p class="reading-text">Rilevazione attuale per la città di Torino: indica il meteo di oggi e non la previsione per le date del festival.</p>
+            <p id="stato-meteo" class="reading-text" aria-live="polite">Caricamento del meteo in corso...</p>
+            <div id="dati-meteo" hidden>
+              <p id="meteo-valori" class="event-meta"></p>
+              <p id="meteo-aggiornamento"></p>
+            </div>
+            <p class="meteo-fonte">
+              <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Dati meteo: Open-Meteo, licenza CC BY 4.0</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="intro">
       <p class="eyebrow">12–13 giugno · Torino · Festival immaginario</p>
       <h1 id="titolo-info">Info e luoghi</h1>
@@ -120,5 +144,6 @@
       }
     });
   </script>
+  <script src="meteo.js"></script>
 </body>
 </html>
