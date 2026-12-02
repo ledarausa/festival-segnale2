@@ -1,68 +1,45 @@
 [
   {
-    "id": 1,
+    "id": "lettere-in-movimento",
     "titolo": "Lettere in movimento",
-    "data": "2026-06-12",
-    "orario": "10:00",
-    "categoria": "Incontro",
     "descrizione": "Come cambia un messaggio quando cambiano le lettere? Un incontro su tipografia, ritmo e comunicazione visiva.",
-    "immagine": "assets/lettere-in-movimento.svg",
-    "immagine_alt": "Lettere geometriche disposte su una griglia",
-    "sede_id": 1
+    "immagine": "assets/lettere-in-movimento.webp",
+    "alt": "Francesca Cipriani a Caduta Libera con sguardo perplesso davanti alle sei caselle vuote delle lettere"
   },
   {
-    "id": 2,
+    "id": "materia-seconda",
     "titolo": "Materia seconda",
-    "data": "2026-06-12",
-    "orario": "14:00",
-    "categoria": "Laboratorio",
     "descrizione": "Un laboratorio per osservare materiali di recupero e immaginare nuovi utilizzi attraverso piccoli esperimenti.",
-    "immagine": "assets/materia-seconda.svg",
-    "immagine_alt": "Forme sovrapposte che richiamano campioni di materiali",
-    "sede_id": 2
+    "immagine": "assets/materia-seconda.webp",
+    "alt": "Valeria Marini a L'Isola dei Famosi mentre gesticola sulla spiaggia accanto a un riquadro tondo con la sua immagine"
   },
   {
-    "id": 3,
+    "id": "la-citta-in-un-manifesto",
     "titolo": "La città in un manifesto",
-    "data": "2026-06-12",
-    "orario": "17:00",
-    "categoria": "Mostra",
     "descrizione": "Una raccolta di manifesti immaginari racconta quartieri, incontri e abitudini della città attraverso forme e colori.",
-    "immagine": "assets/citta-manifesto.svg",
-    "immagine_alt": "Rettangoli colorati compongono una città astratta.",
-    "sede_id": 3
+    "immagine": "assets/citta-manifesto.jpeg",
+    "alt": "Persona intervistata in strada con un microfono davanti ad auto, una volante della polizia e cartelli stradali sullo sfondo"
   },
   {
-    "id": 4,
+    "id": "oggetti-in-dialogo",
     "titolo": "Oggetti in dialogo",
-    "data": "2026-06-13",
-    "orario": "10:00",
-    "categoria": "Incontro",
     "descrizione": "Designer e artigiani discutono come nascono gli oggetti quotidiani, tra funzione, cura dei dettagli e possibilità di riparazione.",
-    "immagine": "assets/oggetti-dialogo.svg",
-    "immagine_alt": "Due forme geometriche si fronteggiano sopra una linea comune.",
-    "sede_id": 1
+    "immagine": "assets/oggetti-dialogo.JPG",
+    "alt": "Donna con tailleur verde menta che tiene in mano una scatola rosa natalizia accanto a un albero di Natale illuminato"
   },
   {
-    "id": 5,
+    "id": "mappe-da-abitare",
     "titolo": "Mappe da abitare",
-    "data": "2026-06-13",
-    "orario": "14:00",
-    "categoria": "Laboratorio",
     "descrizione": "Disegniamo una mappa fatta di percorsi, punti di incontro e luoghi da riscoprire, partendo dall'esperienza di chi li attraversa.",
-    "immagine": "assets/mappe-abitare.svg",
-    "immagine_alt": "Un percorso collega tre punti su una mappa geometrica.",
-    "sede_id": 2
+    "immagine": "assets/mappe-abitare.webp",
+    "alt": "Morgan sul palco di Sanremo con giacca leopardata e microfono in mano mentre guarda verso Bugo che si allontana sullo sfondo"
   },
   {
-    "id": 6,
+    "id": "progettare-insieme",
     "titolo": "Progettare insieme",
-    "data": "2026-06-13",
-    "orario": "17:00",
-    "categoria": "Mostra",
     "descrizione": "Una selezione di progetti collettivi mostra come idee diverse possano diventare un risultato condiviso.",
-    "immagine": "assets/progettare-insieme.svg",
-    "immagine_alt": "Moduli di colori diversi si incastrano in una composizione comune.",
-    "sede_id": 3
+    "immagine": "assets/progettare-insieme.jpg",
+    "alt": "Scritta infuocata con lampadine che recita M' vuoi spusà tra il fumo sulla spiaggia di Temptation Island"
   }
 ]
+
